@@ -123,7 +123,7 @@ export const projects = [
 ]
 
 export const certifications = [
-  { title: 'Certified System Architect (CSA)', issuer: 'Pega',                     icon: '🏛️' },
+  { title: 'Certified System Architect (CSA)', issuer: 'Pega Systems',             icon: '🏛️' },
   { title: 'GitHub Copilot',                   issuer: 'Microsoft',                icon: '💻' },
   { title: 'SQL',                              issuer: 'HackerRank',               icon: '🗄️' },
   { title: 'Java',                             issuer: 'HackerRank',               icon: '☕' },
@@ -131,5 +131,5 @@ export const certifications = [
   { title: 'Basics of Python',                 issuer: 'Infosys SpringBoard',      icon: '🐍' },
   { title: 'Operating Systems Basics',         issuer: 'Cisco Networking Academy', icon: '💻' },
   { title: 'JavaScript Essentials 1',          issuer: 'Cisco Networking Academy', icon: '💻' },
-  { title: 'Programming Essentials in C and Advanced Programming in C', issuer: 'Cisco Networking Academy', icon: '💻' },
+  { title: 'Programming Essentials in C & Advanced Programming in C', issuer: 'Cisco Networking Academy', icon: '💻' },
 ]
